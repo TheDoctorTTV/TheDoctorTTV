@@ -17,11 +17,6 @@ I stream on YouTube and Twitch. I have a moderate amount of programming experien
 * **Python**
 * **U#** (VRChat/Udon Sharp)
 * **UGraph** (VRChat/Visual Scripting)
-  
-## 🎯 Current Focus
-
-* 🔭 Currently focused on **VRChat world development**, streaming on **YouTube & Twitch**, and managing my **website**.
-* 🌱 Actively learning **C#** and **U#** (VRChat) and always eager to pick up new languages.
 
 ## Github Stats
 
