@@ -13,10 +13,11 @@ I stream on YouTube and Twitch. I have a moderate amount of programming experien
 * **Self-Hosting**
 
 ### Programming Languages
-* **C#**
+* **C#** (Learning)
 * **Python**
 * **U#** (VRChat/Udon Sharp)
 * **UGraph** (VRChat/Visual Scripting)
+* **Rust** (Learning)
 
 ## Github Stats
 
