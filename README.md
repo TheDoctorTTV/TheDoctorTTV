@@ -21,7 +21,6 @@ I stream on YouTube and Twitch. I have a moderate amount of programming experien
 ## 🎯 Current Focus
 
 * 🔭 Currently focused on **VRChat world development**, streaming on **YouTube & Twitch**, and managing my **website**.
-* **✨ 2025 Milestone:** **I successfully developed and self-hosted my website, gaining valuable experience with APIs and Database management.**
 * 🌱 Actively learning **C#** and **U#** (VRChat) and always eager to pick up new languages.
 
 ## Github Stats
